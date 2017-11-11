@@ -48,3 +48,8 @@ Yeah.  Run it.  And have a happy new heart attack.  You have been warned!
 ## Run from script
 
     puppet --verbose --debug --detailed-exitcodes site.pp
+
+
+# Unsolved bits
+
+- What is `puppet apply --write-catalog-summary <<< ''` supposed to do?  Is it a time stealer or does it have a good purpose?
