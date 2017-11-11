@@ -9,6 +9,8 @@ Nope! Wait! Puppet's different! Of course!  Here is what how to run it.
 
 ## Run from terminal
 
+> Remember:  This here is all about running puppet standalone.  No server here.  No server wanted!
+
     puppet apply --verbose --debug site.pp
 
 - `apply` means, do what `site.pp` says.
