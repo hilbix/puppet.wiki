@@ -1,3 +1,5 @@
+[ [Home](Home) | About ]
+
 # About
 
 This is my thoughts to `puppet`.
