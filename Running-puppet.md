@@ -2,14 +2,14 @@
 
 # Running puppet
 
+> Remember:  This here is all about running puppet standalone.  No server here.  No server wanted!
+
 - Well, this should be easy, right?  Running something like `puppet`, right?
 - We are familiar with things like this, like `bash script` or `tcl script` or ..
 
-Nope! Wait! Puppet's different! Of course!  Here is what how to run it.
+Nope! Wait! Puppet's different! Of course!  Here is how to run it directly from commandline and scripts.
 
 ## Run from terminal
-
-> Remember:  This here is all about running puppet standalone.  No server here.  No server wanted!
 
     puppet apply --verbose --debug site.pp
 
