@@ -4,4 +4,4 @@
 
 # Some Links
 
-- https://github.com/puppetlabs/docs-archive/blob/main/hiera/1/complete_example.markdown
+- https://github.com/hilbix/puppet-docs-archive/blob/main/hiera/1/complete_example.markdown
