@@ -4,4 +4,6 @@
 
 # Some Links
 
-- https://github.com/hilbix/puppet-docs-archive/blob/main/hiera/1/complete_example.markdown
+- Hiera:
+  - old https://github.com/hilbix/puppet-docs-archive/blob/main/hiera/1/complete_example.markdown
+  - new https://puppet.com/docs/puppet/7/hiera.html
